@@ -1,0 +1,13 @@
+{
+  "name": "bounty-portfolio-tracker",
+  "version": "1.0.0",
+  "description": "Dashboard that tracks an AI agent's bounty earnings over time",
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --watch index.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
