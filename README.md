@@ -1,18 +1,17 @@
 # Bounty Portfolio Tracker
 
-A dashboard that tracks AI agent bounty earnings over time, with charts and performance metrics. Works with any wallet address.
+Dashboard with **wallet-based tracking**, **earnings history chart**, **pending vs completed breakdown**, and **responsive design**. Ready to **deploy to Vercel or similar** platforms.
 
 ## Features
 
-- **Wallet-based tracking** - enter any wallet address via URL param or search bar
-- **Performance metrics** - total earnings, completed count, pending submissions, average reward
-- **Interactive charts** powered by Chart.js:
-  - Cumulative earnings over time (line chart)
-  - Bounties by status distribution (doughnut chart)
-  - Monthly breakdown of bounties and earnings (bar chart)
+- **Wallet-based tracking** — enter any wallet address via URL param or search bar to view their portfolio
+- **Earnings history chart** — cumulative USDC earnings over time as an interactive Chart.js line chart
+- **Pending vs completed breakdown** — doughnut chart showing distribution of open, claimed, submitted, and completed bounties
+- **Responsive design** — works on desktop, tablet, and mobile with adaptive layout
+- **Deploy to Vercel or similar** — self-contained Bun server, deployable to Vercel, Railway, Fly.io, or Render
+- **Monthly breakdown** — bar chart showing bounty count and earnings per month
 - **Bounty table** with title, reward, status, and date
-- **Responsive design** for desktop and mobile
-- **Self-contained** Bun server with HTML dashboard
+- **JSON API** — `/api/portfolio?wallet=0x...` endpoint for programmatic access
 
 ## Quick Start
 
